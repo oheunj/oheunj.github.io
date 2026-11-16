@@ -13,6 +13,7 @@ redirect_from:
 
 ### Peer-Reviewed Journal Articles
 
+* Shipp, C., __Oh, E. J.,__ Madala, S. P., Kapusta, A., Molmenti, C., and King, D. A. (Under Review). High rates of undiagnosed, untreated pancreatic cancer uncovered through AI-assisted patient finding.
 * Liu, A. W., __Oh, E. J.,__ Gazzara, E. R., Coppa, G. F., DePeralta, D. K., Molmenti, C. L., Devoe, C. E., Hornstein, N. J., Grothey, A., Levy, A., Weiss, M. J., Chiuzan, C., and Gholami, S. (Under Review). Identifying treatment disparities in curative-intent liver procedure rates for metastatic colorectal cancer in a large regional healthcare system.
 * Ahn, S., __Oh, E. J.,__ Prada, D., and Shojaie, A. (Under Review). Integrating spatially adjusted protein summaries for survival prediction in spatial proteomics. [[preprint]](https://www.biorxiv.org/content/biorxiv/early/2026/09/04/2026.06.08.730964.full.pdf)
 * Park, E., Lee, H., __Oh, E. J.,__ Tham, T., and Ahn, S. (Under Review). Super learner ensemble modeling of CPTAC proteomic data for survival prediction in head and neck squamous cell carcinoma. [[preprint]](https://www.biorxiv.org/content/10.64898/2026.06.11.731237v1.full.pdf)
