@@ -25,6 +25,8 @@ My [research](https://oheunj.github.io/research/)  focuses on developing statist
 
 I also collaborate with researchers in oncology, surgery, immunology, bioinformatics, and otolaryngology, contributing statistical expertise to interdisciplinary research. My contributions to team science were recognized with the AWSM Collaboration Award.
 
+Email: eoh2 [at] northwell [dot] edu
+
 ## About
 I received a BA and an MA in Applied Statistics from [Yonsei University](https://www.yonsei.ac.kr/en_sc/index.do), and a PhD in Biostatistics from [Columbia University](https://www.columbia.edu/). My dissertation, co-advised by Drs. Min Qian and Ken Cheung, focused on statistical methods for optimal treatment regimes in personalized medicine and mobile health. After completing my PhD, I worked as a Postdoctoral Researcher at the [University of Pennsylvania](https://www.upenn.edu/) under the supervision of Dr. Jinbo Chen. Upon finishing my postdoc, I joined [Northwell Health](https://www.northwell.edu/) as an Assistant Professor.
 
